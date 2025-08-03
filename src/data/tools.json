@@ -1,0 +1,12 @@
+[
+    {
+        "name": "search_database",
+        "description": "Search the product in database",
+        "parameters": {"query": "string", "category": "string (optional)"}
+    },
+    {
+        "name": "send_email",
+        "description": "Send an email",
+        "parameters": {"recipient": "string", "subject": "string", "body": "string"}
+    }
+]
